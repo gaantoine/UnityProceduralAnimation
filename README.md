@@ -1,6 +1,6 @@
 # UnityProceduralAnimation
 
-A procedural animation project in Unity I created by following iHeartGameDev's procedural animation tutorial.
+A procedural animation project in Unity I created by following iHeartGameDev's procedural animation tutorial.  This project demonstrates a fully functional state machine that drives a procedural environment interaction animation.
 
 
 
